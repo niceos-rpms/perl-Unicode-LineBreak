@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "Unicode-LineBreak-2019.001.tar.gz",
+      "gost12": "5bedf503d29b9aaf45e213138b10b5c37106be77795ed3230ef1a89afe46a0f0",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "Unicode-LineBreak-2019.001.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/authors/id/N/NE/NEZUMI/Unicode-LineBreak-2019.001.tar.gz",
+      "sha256": "486762e4cacddcc77b13989f979a029f84630b8175e7fef17989e157d4b6318a",
+      "size": 312225,
+      "token": "https://cpan.metacpan.org/authors/id/N/NE/NEZUMI/Unicode-LineBreak-2019.001.tar.gz",
+      "wanted": "Unicode-LineBreak-2019.001.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-Unicode-LineBreak",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "2019.001-1",
+    "name": "perl-Unicode-LineBreak",
+    "release": "1",
+    "version": "2019.001"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-Unicode-LineBreak.spec",
+    "gost12": "9af2ee44ebb222623a533ec217629afa3850a11b118949e9a92d5bbe6a07b129",
+    "preprocessed_sha256": "e4fb30eb1aa3e02fe4c9146c08680cc81a77be6f12303b6e9b66e188b4209056",
+    "sha256": "6fe439a845b37104f7dce56471b25a7fd91315d066503ab0b81e2735272d6ce5"
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-unicode-linebreak:perl-unicode-linebreak:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "gcc",
+      "libthai-devel",
+      "make",
+      "perl",
+      "perl(Encode) >= 1.98",
+      "perl(ExtUtils::MakeMaker)",
+      "perl(MIME::Charset) >= 1.006.2",
+      "perl(Test::More) >= 0.45",
+      "perl(Test::Pod) >= 1.00",
+      "perl-devel",
+      "pkgconfig",
+      "sombok-devel"
+    ],
+    "Requires": [
+      "perl(Encode) >= 1.98",
+      "perl(MIME::Charset) >= 1.006.2",
+      "perl(XSLoader)"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-Unicode-LineBreak@2019.001-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "91e55a2eb47ad9be53c041bb83d945e350cea289ae5491f29c6998fee96f2458",
+  "metadata_format": 2,
+  "package_dir": "perl-Unicode-LineBreak",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-Unicode-LineBreak.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "Unicode-LineBreak-2019.001.tar.gz",
+        "gost12": "5bedf503d29b9aaf45e213138b10b5c37106be77795ed3230ef1a89afe46a0f0",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "Unicode-LineBreak-2019.001.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/authors/id/N/NE/NEZUMI/Unicode-LineBreak-2019.001.tar.gz",
+        "sha256": "486762e4cacddcc77b13989f979a029f84630b8175e7fef17989e157d4b6318a",
+        "size": 312225,
+        "token": "https://cpan.metacpan.org/authors/id/N/NE/NEZUMI/Unicode-LineBreak-2019.001.tar.gz",
+        "wanted": "Unicode-LineBreak-2019.001.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "2019.001-1",
+    "gost12": "9af2ee44ebb222623a533ec217629afa3850a11b118949e9a92d5bbe6a07b129",
+    "license": "GPL-1.0-or-later OR Artistic-1.0-Perl",
+    "name_tag": "perl-Unicode-LineBreak",
+    "preprocessed_sha256": "e4fb30eb1aa3e02fe4c9146c08680cc81a77be6f12303b6e9b66e188b4209056",
+    "release": "1",
+    "sha256": "6fe439a845b37104f7dce56471b25a7fd91315d066503ab0b81e2735272d6ce5",
+    "summary": "Unicode line breaking algorithm (UAX #14)",
+    "url": "https://metacpan.org/release/Unicode-LineBreak",
+    "version": "2019.001"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}

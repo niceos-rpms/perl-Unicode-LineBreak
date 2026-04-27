@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Unicode-LineBreak"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Unicode-LineBreak",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Unicode-LineBreak"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2019.001-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "6fe439a845b37104f7dce56471b25a7fd91315d066503ab0b81e2735272d6ce5"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "91e55a2eb47ad9be53c041bb83d945e350cea289ae5491f29c6998fee96f2458"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Unicode-LineBreak@2019.001-1",
+      "type": "library",
+      "version": "2019.001-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "486762e4cacddcc77b13989f979a029f84630b8175e7fef17989e157d4b6318a"
+        }
+      ],
+      "name": "Unicode-LineBreak-2019.001.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/authors/id/N/NE/NEZUMI/Unicode-LineBreak-2019.001.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "Unicode-LineBreak-2019.001.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Unicode-LineBreak"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Unicode-LineBreak",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Unicode-LineBreak"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2019.001-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "6fe439a845b37104f7dce56471b25a7fd91315d066503ab0b81e2735272d6ce5"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "91e55a2eb47ad9be53c041bb83d945e350cea289ae5491f29c6998fee96f2458"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Unicode-LineBreak@2019.001-1",
+      "type": "library",
+      "version": "2019.001-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
